@@ -1,0 +1,12 @@
+/vendor/
+/node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.env.*.php
+.DS_Store
+Thumbs.db
+*.log
+/storage/logs/
+/bootstrap/cache/
+.phpunit.result.cache
